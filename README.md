@@ -169,7 +169,7 @@ A CV and AI based system that enables to identify the obstacles to overcom all t
 
 </tr>
 </table>
-<h2 align="center">💻 Competitive Programming</h2>
+<h2 >Competitive Programming</h2>
 
 <hr style="border:0; height:2px; background: linear-gradient(to right, #00B4D8, #FFD700, transparent);" />
 
@@ -181,26 +181,21 @@ A CV and AI based system that enables to identify the obstacles to overcom all t
 <!-- LeetCode -->
 <td width="50%" align="center" style="padding:15px;">
 
-<h3>🟢 LeetCode</h3>
+<h3> LeetCode</h3>
 
 <a href="https://leetcode.com/u/malathi_k/" target="_blank">
 <img src="https://leetcard.jacoblin.cool/malathi_k?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="100%" />
 </a>
-
+<a href="https://leetcode.com/u/malathi_k/" target="_blank">
+<img src="https://img.shields.io/badge/LeetCode_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
+</a>
 </td>
 
 <!-- CodeChef -->
-<td width="50%" align="center" style="padding:15px; position:relative;">
+<td width="50%" align="center" style="padding:15px;">
 
-<h3>🟤 CodeChef</h3>
+<h3> CodeChef</h3>
 
-<!-- Small Corner Badge -->
-<img src="assets/codechef-500-gold.png" 
-     width="90" 
-     style="position:absolute; top:10px; right:10px;" 
-     alt="500 Problems Badge"/>
-
-<a href="https://www.codechef.com/users/kit23bam028" target="_blank">
 <img src="https://img.shields.io/badge/Max%20Rating-1249-orange?style=for-the-badge" />
 <br>
 <img src="https://img.shields.io/badge/Current%20Rating-1249-1E90FF?style=for-the-badge" />
@@ -208,6 +203,15 @@ A CV and AI based system that enables to identify the obstacles to overcom all t
 <img src="https://img.shields.io/badge/Contests-81-blue?style=for-the-badge" />
 <br>
 <img src="https://img.shields.io/badge/Division-Div%204-1E90FF?style=for-the-badge" />
+<br>
+<img src="https://img.shields.io/badge/Global%20Rank-63384-6A5ACD?style=for-the-badge" />
+<br>
+<img src="https://img.shields.io/badge/Country%20Rank-59525-20B2AA?style=for-the-badge" />
+
+<br>
+
+<a href="https://www.codechef.com/users/kit23bam028" target="_blank">
+<img src="https://img.shields.io/badge/Visit%20CodeChef%20Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
 </a>
 
 </td>
@@ -216,8 +220,6 @@ A CV and AI based system that enables to identify the obstacles to overcom all t
 </table>
 
 </div>
-
-
 
 
 
