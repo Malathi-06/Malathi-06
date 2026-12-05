@@ -5,7 +5,7 @@
 <p align="center">AI & Full-Stack Developer | ML Enthusiast </p>
 
 ---
-<div align="center">
+
 <details open>
 <summary><b>Languages</b></summary>
 <br/>
@@ -91,7 +91,6 @@
 ![IoT](https://img.shields.io/badge/Internet_of_Things-0A84FF?style=for-the-badge&logo=internetofthings&logoColor=white)
 
 </details>
-</div>
 <h3>Professional Skills</h3>
 
 <table align="center">
@@ -306,7 +305,7 @@ A CV and AI based system that enables to identify the obstacles to overcom all t
 <h3>Connect With Me</h3>
 
 
-<a href="https://www.linkedin.com/in/malathi-k/" target="_blank">
+<a href="https://www.linkedin.com/in/malathi-k-a70261290/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
